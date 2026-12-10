@@ -11,3 +11,12 @@ En el Track A, cada afirmación del business case cita evidencia de nuestro DDR:
 S y C se comunican por Thread. El BR enlaza la malla con el Mac por Wi-Fi. La ruta de Nivel 1 mantiene CoAP plano, un termopar MAX6675 en S y el LED demostrativo.
 
 [Estado del proyecto](docs/ESTADO.md) · [Contratos](docs/API.md) · [Hardware](docs/HARDWARE.md) · [Runbook](docs/RUNBOOK.md)
+
+## Entrega · SoilSense Smart Alert
+
+- [Business Case (4 páginas)](entrega/Business_Case_SoilSense.pdf)
+- [Construction viewpoint e IoT System Pattern (1 página)](entrega/Construction_Viewpoint_SoilSense.pdf)
+- [Pitch para presentar (7 diapositivas)](entrega/Pitch_SoilSense_con_piloto.pdf) y [pitch original](entrega/SoilSense_Smart_Alert_Pitch_IoT_STR_corta.pdf)
+- [Evidencia de las pruebas](entrega/evidencia/)
+
+El Business Case cita los precios de catálogo de la electrónica y presenta los costos y beneficios por validar del piloto. El resumen de Construction describe el firmware de main e identifica la alarma local STR como un ensayo aparte reportado en el pitch. [Matriz de pruebas](docs/PRUEBAS.md)
